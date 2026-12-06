@@ -26,7 +26,16 @@ fi
 
 ENDPOINT="https://api.zeroshot.now/v1/agent/route"
 
-if command -v python3 >/dev/null 2>&1; then
+has_working_python3() {
+  local py
+  py="$(command -v python3 2>/dev/null)" || return 1
+  if [[ "$py" == "/usr/bin/python3" ]] && ! xcode-select -p >/dev/null 2>&1; then
+    return 1
+  fi
+  "$py" -c 'import json, sys' </dev/null >/dev/null 2>&1
+}
+
+if has_working_python3; then
   PAYLOAD="$(printf '%s' "$TEXT" | python3 -c 'import json, sys; print(json.dumps({"text": sys.stdin.read()}))')"
   RESPONSE="$(curl -fsS -m 15 -X POST "$ENDPOINT" -H "Content-Type: application/json" -d "$PAYLOAD")" || {
     echo "Failed to reach Zero Shot API ($ENDPOINT)."
