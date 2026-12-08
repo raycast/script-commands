@@ -96,6 +96,7 @@ This repository contains sample commands and documentation to write your own one
   - [WebStorm](#webstorm)
   - [Wikipedia](#wikipedia)
   - [Y Pomodoro](#y-pomodoro)
+  - [Zeroshot](#zeroshot)
   - [iTerm](#iterm)
   - [iconsur](#iconsur)
   - [optionOS](#optionos)
@@ -767,6 +768,14 @@ This repository contains sample commands and documentation to write your own one
 | 🍅 | [Show](apps/y-pomodoro/show.sh) | Show active pomodoro timer using [y-pomodoro](https://github.com/jesse-c/y-pomodoro) | [Jesse Claven](https://github.com/jesse-c) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
 | 🍅 | [Start](apps/y-pomodoro/start.sh) | Start a pomodoro timer using [y-pomodoro](https://github.com/jesse-c/y-pomodoro) | [Jesse Claven](https://github.com/jesse-c) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
 | 🍅 | [Stop](apps/y-pomodoro/stop.sh) | Stop active pomodoro timer using [y-pomodoro](https://github.com/jesse-c/y-pomodoro) | [Jesse Claven](https://github.com/jesse-c) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
+
+#### Zeroshot
+
+| Icon | Title | Description | Author | Args | Templ | Lang | Platform |
+| :--: | ----- | ----------- | :----: | :--: | :---: | :--: | :------: |
+| <img src="https://raw.githubusercontent.com/raycast/script-commands/master/commands/apps/zeroshot/images/zeroshot.png" width="20" height="20"> | [Audit Clipboard Draft](apps/zeroshot/zeroshot-audit-clipboard.sh) | Audit clipboard text for AI-slop tells, tone risks, clarity score, and recommended Zero Shot lenses (free, no account required). | [Mike Clinton](https://github.com/MikeClintonAI) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
+| <img src="https://raw.githubusercontent.com/raycast/script-commands/master/commands/apps/zeroshot/images/zeroshot.png" width="20" height="20"> | [Polish Clipboard](apps/zeroshot/zeroshot-polish-clipboard.sh) | Remove AI-slop clichés and polish clipboard text in place using Zero Shot. | [Mike Clinton](https://github.com/MikeClintonAI) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
+| <img src="https://raw.githubusercontent.com/raycast/script-commands/master/commands/apps/zeroshot/images/zeroshot.png" width="20" height="20"> | [Soften Clipboard (Diplomat)](apps/zeroshot/zeroshot-diplomat-clipboard.sh) | Soften harsh or passive-aggressive clipboard text in place using the Zero Shot Diplomat lens. | [Mike Clinton](https://github.com/MikeClintonAI) |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
 
 #### iTerm
 

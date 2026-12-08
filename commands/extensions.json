@@ -7270,6 +7270,96 @@
           ]
         },
         {
+          "name" : "Zeroshot",
+          "path" : "zeroshot",
+          "scriptCommands" : [
+            {
+              "authors" : [
+                {
+                  "name" : "Mike Clinton",
+                  "url" : "https:\/\/github.com\/MikeClintonAI"
+                }
+              ],
+              "createdAt" : "2026-12-08T03:41:45-06:00",
+              "currentDirectoryPath" : null,
+              "description" : "Audit clipboard text for AI-slop tells, tone risks, clarity score, and recommended Zero Shot lenses (free, no account required).",
+              "filename" : "zeroshot-audit-clipboard.sh",
+              "hasArguments" : false,
+              "icon" : {
+                "dark" : null,
+                "light" : "images\/zeroshot.png"
+              },
+              "identifier" : "c32095c7f19170bb525daa728031f6c6",
+              "isTemplate" : false,
+              "language" : "bash",
+              "mode" : "fullOutput",
+              "needsConfirmation" : null,
+              "packageName" : "Zero Shot",
+              "path" : "apps\/zeroshot\/",
+              "refreshTime" : null,
+              "schemaVersion" : 1,
+              "title" : "Audit Clipboard Draft",
+              "updatedAt" : "2026-12-08T03:41:45-06:00"
+            },
+            {
+              "authors" : [
+                {
+                  "name" : "Mike Clinton",
+                  "url" : "https:\/\/github.com\/MikeClintonAI"
+                }
+              ],
+              "createdAt" : "2026-12-08T03:41:45-06:00",
+              "currentDirectoryPath" : null,
+              "description" : "Remove AI-slop clichés and polish clipboard text in place using Zero Shot.",
+              "filename" : "zeroshot-polish-clipboard.sh",
+              "hasArguments" : false,
+              "icon" : {
+                "dark" : null,
+                "light" : "images\/zeroshot.png"
+              },
+              "identifier" : "f3c89119c744188f225673a772290d3c",
+              "isTemplate" : false,
+              "language" : "bash",
+              "mode" : "silent",
+              "needsConfirmation" : null,
+              "packageName" : "Zero Shot",
+              "path" : "apps\/zeroshot\/",
+              "refreshTime" : null,
+              "schemaVersion" : 1,
+              "title" : "Polish Clipboard",
+              "updatedAt" : "2026-12-08T03:41:45-06:00"
+            },
+            {
+              "authors" : [
+                {
+                  "name" : "Mike Clinton",
+                  "url" : "https:\/\/github.com\/MikeClintonAI"
+                }
+              ],
+              "createdAt" : "2026-12-08T03:41:45-06:00",
+              "currentDirectoryPath" : null,
+              "description" : "Soften harsh or passive-aggressive clipboard text in place using the Zero Shot Diplomat lens.",
+              "filename" : "zeroshot-diplomat-clipboard.sh",
+              "hasArguments" : false,
+              "icon" : {
+                "dark" : null,
+                "light" : "images\/zeroshot.png"
+              },
+              "identifier" : "470f2a144a2cd61f0cd61e99cccbc28b",
+              "isTemplate" : false,
+              "language" : "bash",
+              "mode" : "silent",
+              "needsConfirmation" : null,
+              "packageName" : "Zero Shot",
+              "path" : "apps\/zeroshot\/",
+              "refreshTime" : null,
+              "schemaVersion" : 1,
+              "title" : "Soften Clipboard (Diplomat)",
+              "updatedAt" : "2026-12-08T03:41:45-06:00"
+            }
+          ]
+        },
+        {
           "name" : "iTerm",
           "path" : "iterm",
           "scriptCommands" : [
@@ -25227,14 +25317,23 @@
       "name" : "pwsh"
     },
     {
+      "displayName" : "Bash",
+      "icon" : "icon-bash.png",
+      "name" : "bash"
+    },
+    {
+      "displayName" : "Swift",
+      "icon" : "icon-swift.png",
+      "name" : "swift"
+    },
+    {
       "displayName" : "Python",
       "icon" : "icon-python.png",
       "name" : "python"
     },
     {
-      "displayName" : "AppleScript",
-      "icon" : "icon-applescript.png",
-      "name" : "applescript"
+      "displayName" : "pwsh\r",
+      "name" : "pwsh\r"
     },
     {
       "displayName" : "Ruby",
@@ -25247,23 +25346,14 @@
       "name" : "node"
     },
     {
-      "displayName" : "Bash",
-      "icon" : "icon-bash.png",
-      "name" : "bash"
-    },
-    {
-      "displayName" : "Swift",
-      "icon" : "icon-swift.png",
-      "name" : "swift"
-    },
-    {
-      "displayName" : "pwsh\r",
-      "name" : "pwsh\r"
+      "displayName" : "AppleScript",
+      "icon" : "icon-applescript.png",
+      "name" : "applescript"
     }
   ],
   "metadata" : [
 
   ],
-  "totalScriptCommands" : 876,
+  "totalScriptCommands" : 879,
   "updatedAt" : "2026-04-27T07:55:22Z"
 }
