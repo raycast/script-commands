@@ -145,6 +145,7 @@ This repository contains sample commands and documentation to write your own one
   - [Cmus](#cmus)
   - [Endel](#endel)
   - [Lowfi](#lowfi)
+  - [PodLocal](#podlocal)
   - [Sonos](#sonos)
   - [Speaker Setup](#speaker-setup)
   - [Spotify](#spotify)
@@ -1319,6 +1320,13 @@ This repository contains sample commands and documentation to write your own one
 | Icon | Title | Description | Author | Args | Templ | Lang | Platform |
 | :--: | ----- | ----------- | :----: | :--: | :---: | :--: | :------: |
 |  | [Lowfi](media/lowfi/lowfi.sh) | N/A | Raycast |  |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
+
+#### PodLocal
+
+| Icon | Title | Description | Author | Args | Templ | Lang | Platform |
+| :--: | ----- | ----------- | :----: | :--: | :---: | :--: | :------: |
+| ✨ | [Ask PodLocal Library](media/podlocal/ask-podlocal-library.sh) | Query your local PodLocal podcast knowledge base with timestamped [HH:MM:SS] citations. | [Jinghao Zhao](https://github.com/JinghaoZhao) | ✅ |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
+| 🎙️ | [Send Podcast to PodLocal](media/podlocal/send-podcast-to-podlocal.sh) | Queue any Apple Podcasts, Spotify, Xiaoyuzhou, YouTube, Substack, or RSS URL in your local PodLocal server. | [Jinghao Zhao](https://github.com/JinghaoZhao) | ✅ |  | <img src="images/icon-bash.png" width="20" height="20" title="Bash"> | macOS |
 
 #### Sonos
 

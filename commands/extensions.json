@@ -16244,6 +16244,68 @@
           ]
         },
         {
+          "name" : "PodLocal",
+          "path" : "podlocal",
+          "scriptCommands" : [
+            {
+              "authors" : [
+                {
+                  "name" : "Jinghao Zhao",
+                  "url" : "https:\/\/github.com\/JinghaoZhao"
+                }
+              ],
+              "createdAt" : "2026-12-21T04:21:59-08:00",
+              "currentDirectoryPath" : null,
+              "description" : "Query your local PodLocal podcast knowledge base with timestamped [HH:MM:SS] citations.",
+              "filename" : "ask-podlocal-library.sh",
+              "hasArguments" : true,
+              "icon" : {
+                "dark" : null,
+                "light" : "✨"
+              },
+              "identifier" : "4ead050dbb4e87ae2fd5b7537e67ad8f",
+              "isTemplate" : false,
+              "language" : "bash",
+              "mode" : "fullOutput",
+              "needsConfirmation" : null,
+              "packageName" : "PodLocal",
+              "path" : "media\/podlocal\/",
+              "refreshTime" : null,
+              "schemaVersion" : 1,
+              "title" : "Ask PodLocal Library",
+              "updatedAt" : "2026-12-21T04:21:59-08:00"
+            },
+            {
+              "authors" : [
+                {
+                  "name" : "Jinghao Zhao",
+                  "url" : "https:\/\/github.com\/JinghaoZhao"
+                }
+              ],
+              "createdAt" : "2026-12-21T04:21:59-08:00",
+              "currentDirectoryPath" : null,
+              "description" : "Queue any Apple Podcasts, Spotify, Xiaoyuzhou, YouTube, Substack, or RSS URL in your local PodLocal server.",
+              "filename" : "send-podcast-to-podlocal.sh",
+              "hasArguments" : true,
+              "icon" : {
+                "dark" : null,
+                "light" : "🎙️"
+              },
+              "identifier" : "24db528dd167de5be62a29b2374a4e5d",
+              "isTemplate" : false,
+              "language" : "bash",
+              "mode" : "compact",
+              "needsConfirmation" : null,
+              "packageName" : "PodLocal",
+              "path" : "media\/podlocal\/",
+              "refreshTime" : null,
+              "schemaVersion" : 1,
+              "title" : "Send Podcast to PodLocal",
+              "updatedAt" : "2026-12-21T04:21:59-08:00"
+            }
+          ]
+        },
+        {
           "name" : "Sonos",
           "path" : "sonos",
           "readme" : "media\/sonos\/README.md",
@@ -25312,9 +25374,9 @@
   ],
   "languages" : [
     {
-      "displayName" : "PowerShell",
-      "icon" : "icon-powershell.png",
-      "name" : "pwsh"
+      "displayName" : "Swift",
+      "icon" : "icon-swift.png",
+      "name" : "swift"
     },
     {
       "displayName" : "Bash",
@@ -25322,9 +25384,14 @@
       "name" : "bash"
     },
     {
-      "displayName" : "Swift",
-      "icon" : "icon-swift.png",
-      "name" : "swift"
+      "displayName" : "AppleScript",
+      "icon" : "icon-applescript.png",
+      "name" : "applescript"
+    },
+    {
+      "displayName" : "PowerShell",
+      "icon" : "icon-powershell.png",
+      "name" : "pwsh"
     },
     {
       "displayName" : "Python",
@@ -25344,16 +25411,11 @@
       "displayName" : "Node",
       "icon" : "icon-nodejs.png",
       "name" : "node"
-    },
-    {
-      "displayName" : "AppleScript",
-      "icon" : "icon-applescript.png",
-      "name" : "applescript"
     }
   ],
   "metadata" : [
 
   ],
-  "totalScriptCommands" : 879,
+  "totalScriptCommands" : 881,
   "updatedAt" : "2026-04-27T07:55:22Z"
 }
