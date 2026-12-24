@@ -1,10 +1,13 @@
 #!/bin/bash
 
-# Use a trusted local queue from @primitivesystemsdev/first-worker 0.8.1.
-# To try it with Node 24.24.0, start in an empty folder.
-#   npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.8.1 --init
-#   cd first-export && node worker.mjs request november 2026-11
-#   echo "$PWD/first-export.sqlite"
+# Choose an existing queue you trust, or try a sample in an empty directory.
+# The optional setup runs the published CLI. Use Node 24.24.0 and npm 11.
+# Check that your registry returns 0.8.1 before running it.
+#   npm view @primitivesystemsdev/first-worker@0.8.1 version
+#   npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.8.1 --init &&
+#     cd first-export &&
+#     node worker.mjs request november 2026-11 &&
+#     echo "$PWD/first-export.sqlite"
 # After saving a request, paste the absolute path to first-job/requests.sqlite
 # or first-export/first-export.sqlite. In first-export, run
 #   node worker.mjs work-next
