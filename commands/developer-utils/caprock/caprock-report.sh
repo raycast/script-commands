@@ -17,8 +17,9 @@
 # @raycast.author Dima Solodukha
 # @raycast.authorURL https://caprock.dev/?ref=raycast-script
 
-# Raycast runs scripts in a non-login shell, so add the usual Homebrew locations.
-export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+# Raycast runs scripts in a non-login shell, so add the usual Homebrew locations and the app bundle
+# (the cask installs Caprock.app but does not link `caprock` into Homebrew's bin).
+export PATH="/opt/homebrew/bin:/usr/local/bin:/Applications/Caprock.app/Contents/MacOS:$HOME/Applications/Caprock.app/Contents/MacOS:$PATH"
 
 if ! command -v caprock &> /dev/null; then
   echo "Caprock is needed: brew install --cask dspv/tap/caprock-app"
