@@ -2,7 +2,7 @@
 
 # Requires Lantern by Khaos Studios, running with a saved brightness preset.
 # Install in Applications from https://khaosstudio.com/lantern/releases/mac/
-# Lantern includes a seven-day trial and costs US$4.99 once.
+# Manual brightness is free. Presets require Lantern Pro (seven-day trial, then US$4.99 once).
 
 # @raycast.schemaVersion 1
 # @raycast.title Apply Brightness Preset
